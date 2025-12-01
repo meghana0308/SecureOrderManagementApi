@@ -1,0 +1,20 @@
+# Ignore build outputs
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.dbmdl
+
+# Ignore temporary files
+*.log
+*.tmp
+*.vsconfig
+
+# Ignore JetBrains Rider folder
+.idea/
+
+# Ignore node_modules (if any)
+node_modules/
